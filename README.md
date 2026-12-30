@@ -11,6 +11,8 @@ I rebuild the apps that annoy me. Free, open source, no bloat.
 
 I also run AI models on my own server at home.
 
-Built with AI, tested by me. Found a bug? Open an issue. I fix things when I feel like it, or when it annoys me too.
+Built with AI, tested by me.
+
+Updates are random. I update things when I need something, and fix bugs when I feel like it or when they annoy me too. You can still open an issue.
 
 X: [@kanorin_dev](https://x.com/kanorin_dev)
