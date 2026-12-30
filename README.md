@@ -9,7 +9,23 @@ I rebuild the apps that annoy me. Free, open source, no bloat.
 | [**Simple Cursor Tracker**](https://github.com/Kanorin-chan/Simple-Cursor-Tracker) | A cursor trail and tablet area overlay for OBS, made for osu! and OpenTabletDriver. |
 | [**RPG-Translator**](https://github.com/Kanorin-chan/RPG-Translator--) | Translates RPG Maker and Wolf games with a local AI model, with a backup you can roll back. |
 
-I also run AI models on my own server at home.
+## My home server
+
+I run AI models at home, on my own hardware.
+
+| | |
+|---|---|
+| GPU | NVIDIA CMP 170HX, a mining card [unlocked](https://github.com/amoghmunikote/cmpunlocker) from 8 GB to 64 GB |
+| CPU | AMD EPYC 7452, 32 cores |
+| Memory | 256 GB DDR4-3200 |
+| Board | Gigabyte MZ32-AR0 |
+| System | Ubuntu 26.04, 1 TB NVMe |
+
+It runs language models (Qwen, GLM, Gemma), image generation and text to speech. The biggest is GLM-5.3-Flash, 321 billion parameters, split between the one card and memory.
+
+My notes on the card: [cmp170hx-qwen38-flash-next](https://github.com/Kanorin-chan/cmp170hx-qwen38-flash-next)
+
+## Good to know
 
 Built with AI, tested by me.
 
